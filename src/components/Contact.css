@@ -1,0 +1,589 @@
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact {
+  position: relative;
+  width: 100%;
+  padding: 120px 48px 35px;
+  background: #070708;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.contact::before {
+  content: "";
+  position: absolute;
+
+  width: 700px;
+  height: 700px;
+
+  right: -300px;
+  top: 15%;
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    rgba(105, 80, 255, 0.12),
+    transparent 68%
+  );
+
+  filter: blur(45px);
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.contact-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-bottom: 24px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* =========================================
+   MAIN
+========================================= */
+
+.contact-main {
+  display: grid;
+
+  grid-template-columns: 1.4fr 0.6fr;
+
+  gap: 80px;
+
+  align-items: end;
+
+  padding: 75px 0 85px;
+}
+
+/* =========================================
+   HEADLINE
+========================================= */
+
+.contact-eyebrow {
+  margin: 0 0 25px;
+
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.contact-intro h2 {
+  margin: 0;
+
+  font-family: "Syne", sans-serif;
+
+  font-size: clamp(4.5rem, 10vw, 10rem);
+
+  line-height: 0.78;
+
+  letter-spacing: -0.075em;
+
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+/* =========================================
+   SIDE
+========================================= */
+
+.contact-side {
+  max-width: 380px;
+  padding-bottom: 8px;
+}
+
+.contact-side p {
+  margin: 0 0 30px;
+
+  font-size: 14px;
+  line-height: 1.75;
+
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.contact-email {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 22px;
+
+  padding-bottom: 8px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+
+  font-size: 10px;
+
+  letter-spacing: 0.16em;
+
+  text-transform: uppercase;
+
+  transition:
+    gap 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.contact-email:hover {
+  gap: 32px;
+  border-color: white;
+}
+
+/* =========================================
+   CONTACT GRID
+========================================= */
+
+.contact-actions {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.contact-card {
+  position: relative;
+
+  min-height: 210px;
+
+  padding: 22px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+  overflow: hidden;
+
+  transition:
+    background 0.45s ease,
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* subtle glow */
+
+.contact-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  top: -110px;
+  right: -90px;
+
+  border-radius: 50%;
+
+  opacity: 0;
+
+  filter: blur(35px);
+
+  transition: opacity 0.5s ease;
+
+  pointer-events: none;
+}
+
+.contact-card:hover::before {
+  opacity: 1;
+}
+
+/* =========================================
+   BRAND ATMOSPHERES
+========================================= */
+
+.whatsapp-card::before {
+  background: rgba(37, 211, 102, 0.2);
+}
+
+.email-card::before {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.x-card::before {
+  background: rgba(120, 120, 120, 0.15);
+}
+
+.instagram-card::before {
+  background: rgba(225, 48, 108, 0.18);
+}
+
+/* =========================================
+   HOVER
+========================================= */
+
+.contact-card:hover {
+  transform: translateY(-6px);
+
+  background: rgba(255, 255, 255, 0.025);
+}
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.contact-card-top {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+}
+
+/* =========================================
+   ICON
+========================================= */
+
+.contact-icon {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.14);
+
+  border-radius: 50%;
+
+  transition:
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.contact-icon svg {
+  width: 19px;
+  height: 19px;
+
+  fill: currentColor;
+
+  stroke: currentColor;
+
+  stroke-width: 1.4;
+}
+
+.contact-card:hover .contact-icon {
+  transform: scale(1.08) rotate(-7deg);
+}
+
+/* =========================================
+   BRAND ICON STATES
+========================================= */
+
+.whatsapp-card:hover .contact-icon {
+  color: #25d366;
+
+  border-color: rgba(37, 211, 102, 0.45);
+
+  background: rgba(37, 211, 102, 0.08);
+}
+
+.email-card:hover .contact-icon {
+  color: white;
+
+  border-color: rgba(255, 255, 255, 0.45);
+
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.x-card:hover .contact-icon {
+  color: white;
+
+  border-color: rgba(255, 255, 255, 0.45);
+
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.instagram-card:hover .contact-icon {
+  color: #ff4f91;
+
+  border-color: rgba(255, 79, 145, 0.45);
+
+  background: rgba(255, 79, 145, 0.08);
+}
+
+/* Instagram icon */
+
+.instagram-icon svg {
+  fill: none;
+}
+
+.instagram-icon svg path,
+.instagram-icon svg rect {
+  fill: none;
+}
+
+.instagram-icon svg circle {
+  fill: none;
+}
+
+.instagram-dot {
+  fill: currentColor !important;
+  stroke: none;
+}
+
+/* =========================================
+   ARROW
+========================================= */
+
+.contact-arrow {
+  position: relative;
+  z-index: 2;
+
+  font-size: 17px;
+
+  color: rgba(255, 255, 255, 0.3);
+
+  transition:
+    transform 0.35s ease,
+    color 0.35s ease;
+}
+
+.contact-card:hover .contact-arrow {
+  transform: translate(4px, -4px);
+
+  color: white;
+}
+
+/* =========================================
+   CARD INFORMATION
+========================================= */
+
+.contact-card-info {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-card-info span {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 10px;
+
+  letter-spacing: 0.16em;
+
+  text-transform: uppercase;
+
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.contact-card-info p {
+  margin: 0;
+
+  font-size: 12px;
+
+  color: rgba(255, 255, 255, 0.35);
+
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.contact-card-footer {
+  position: relative;
+  z-index: 2;
+
+  padding-top: 16px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+
+  font-size: 8px;
+
+  letter-spacing: 0.14em;
+
+  color: rgba(255, 255, 255, 0.2);
+
+  transition: color 0.3s ease;
+}
+
+.contact-card:hover .contact-card-footer {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.contact-footer {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding-top: 30px;
+
+  font-size: 8px;
+
+  letter-spacing: 0.16em;
+
+  text-transform: uppercase;
+
+  color: rgba(255, 255, 255, 0.2);
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .contact {
+    padding: 90px 20px 25px;
+  }
+
+  .contact-header {
+    font-size: 8px;
+  }
+
+  .contact-header span:last-child {
+    display: none;
+  }
+
+  .contact-main {
+    display: block;
+
+    padding: 55px 0 60px;
+  }
+
+  .contact-eyebrow {
+    margin-bottom: 22px;
+  }
+
+  .contact-intro h2 {
+    font-size: clamp(3.7rem, 17vw, 6rem);
+
+    line-height: 0.82;
+  }
+
+  .contact-side {
+    max-width: 330px;
+
+    margin-top: 50px;
+  }
+
+  .contact-side p {
+    font-size: 13px;
+
+    line-height: 1.7;
+  }
+
+  /* two column contact grid */
+
+  .contact-actions {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-card {
+    min-height: 175px;
+
+    padding: 17px;
+  }
+
+  .contact-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .contact-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .contact-arrow {
+    font-size: 15px;
+  }
+
+  .contact-card-info span {
+    font-size: 8px;
+  }
+
+  .contact-card-info p {
+    font-size: 10px;
+  }
+
+  .contact-card-footer {
+    font-size: 7px;
+  }
+
+  .contact-footer {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    line-height: 1.5;
+  }
+}
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 380px) {
+
+  .contact {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .contact-intro h2 {
+    font-size: 3.3rem;
+  }
+
+  .contact-card {
+    min-height: 165px;
+
+    padding: 14px;
+  }
+
+  .contact-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .contact-card-info span {
+    font-size: 7px;
+  }
+
+  .contact-card-info p {
+    font-size: 9px;
+  }
+}
