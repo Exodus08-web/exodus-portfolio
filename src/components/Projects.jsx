@@ -1,11 +1,22 @@
 import "./Projects.css";
 
+import maraMari from "../assets/projects/mara-mari.png";
 import outpouring from "../assets/projects/outpouring.png";
 import tof from "../assets/projects/tof.png";
 import uncleMoore from "../assets/projects/uncle-moore.png";
+
 const projects = [
   {
     number: "01",
+    title: "MARA MARI",
+    category: "FOOD / BRAND EXPERIENCE",
+    description:
+      "A cinematic hero experience designed and built for Mara-Mari, a UAE-based juice brand, focused on bold visuals, motion and product storytelling.",
+    image: maraMari,
+    link: "https://mara-mari.vercel.app/",
+  },
+  {
+    number: "02",
     title: "THE OUTPOURING",
     category: "EVENT / DIGITAL EXPERIENCE",
     description:
@@ -14,7 +25,7 @@ const projects = [
     link: "https://the-outpouring-fqrf.vercel.app/",
   },
   {
-    number: "02",
+    number: "03",
     title: "TOF LUXURY",
     category: "E-COMMERCE / BRAND EXPERIENCE",
     description:
@@ -23,7 +34,7 @@ const projects = [
     link: "https://exodus08-web.github.io/TOF-Luxury-website/",
   },
   {
-    number: "03",
+    number: "04",
     title: "UNCLE MOORE MOTION",
     category: "AUTOMOTIVE / WEB EXPERIENCE",
     description:
@@ -115,7 +126,6 @@ function Projects() {
                 className="project-link"
               >
                 EXPLORE PROJECT
-                <span>↗</span>
               </a>
             </div>
 
@@ -138,7 +148,6 @@ function Projects() {
 
         <a href="#contact" className="projects-contact-link">
           WORK WITH ME
-          <span>↗</span>
         </a>
 
       </div>

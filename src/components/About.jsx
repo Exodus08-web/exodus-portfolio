@@ -49,7 +49,6 @@ function About() {
             className="about-link"
           >
             SEE WHAT I'VE BUILT
-            <span>↗</span>
           </a>
 
         </div>

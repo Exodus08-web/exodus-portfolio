@@ -355,28 +355,6 @@
   stroke: none;
 }
 
-/* =========================================
-   ARROW
-========================================= */
-
-.contact-arrow {
-  position: relative;
-  z-index: 2;
-
-  font-size: 17px;
-
-  color: rgba(255, 255, 255, 0.3);
-
-  transition:
-    transform 0.35s ease,
-    color 0.35s ease;
-}
-
-.contact-card:hover .contact-arrow {
-  transform: translate(4px, -4px);
-
-  color: white;
-}
 
 /* =========================================
    CARD INFORMATION
@@ -526,9 +504,6 @@
     height: 17px;
   }
 
-  .contact-arrow {
-    font-size: 15px;
-  }
 
   .contact-card-info span {
     font-size: 8px;

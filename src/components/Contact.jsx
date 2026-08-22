@@ -34,7 +34,6 @@ function Contact() {
             className="contact-email"
           >
             <span>EMAIL ME</span>
-            <span>↗</span>
           </a>
         </div>
       </div>
@@ -59,8 +58,6 @@ function Contact() {
                 />
               </svg>
             </div>
-
-            <span className="contact-arrow">↗</span>
           </div>
 
           <div className="contact-card-info">
@@ -87,8 +84,6 @@ function Contact() {
                 <path d="m3 6 9 7 9-7" />
               </svg>
             </div>
-
-            <span className="contact-arrow">↗</span>
           </div>
 
           <div className="contact-card-info">
@@ -116,8 +111,6 @@ function Contact() {
                 <path d="M18.9 2h3.68l-8.04 9.19L24 22h-7.41l-5.8-7.58L4.17 22H.49l8.6-9.83L0 2h7.6l5.24 6.93L18.9 2Zm-1.29 17.82h2.04L6.48 4.06H4.29l13.32 15.76Z" />
               </svg>
             </div>
-
-            <span className="contact-arrow">↗</span>
           </div>
 
           <div className="contact-card-info">
@@ -159,8 +152,6 @@ function Contact() {
                 />
               </svg>
             </div>
-
-            <span className="contact-arrow">↗</span>
           </div>
 
           <div className="contact-card-info">

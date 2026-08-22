@@ -55,16 +55,15 @@ function Hero() {
           <br />
 
           <span className="kinetic-text-bottom">
-            THE <br/>INTERNET.
+            THE <br />
+            INTERNET.
           </span>
         </h1>
 
         <div className="hero-statement">
           <span className="statement-line"></span>
 
-          <p>
-            The Internet is Alive.
-          </p>
+          <p>The Internet is Alive.</p>
         </div>
 
         <p className="hero-description">
@@ -76,12 +75,10 @@ function Hero() {
         <div className="hero-actions">
           <a href="#projects" className="primary-button">
             VIEW MY WORK
-            <span>↗</span>
           </a>
 
           <a href="#contact" className="secondary-button">
             LET'S BUILD
-            <span>↗</span>
           </a>
         </div>
       </div>
@@ -96,7 +93,6 @@ function Hero() {
 
         <div className="scroll-indicator">
           <span>SCROLL TO EXPLORE</span>
-          <span className="scroll-arrow">↓</span>
         </div>
       </div>
     </section>
