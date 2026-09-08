@@ -1,5 +1,6 @@
 import "./Projects.css";
 
+import dewatech from "../assets/projects/dewatech.png";
 import maraMari from "../assets/projects/mara-mari.png";
 import outpouring from "../assets/projects/outpouring.png";
 import tof from "../assets/projects/tof.png";
@@ -8,6 +9,16 @@ import uncleMoore from "../assets/projects/uncle-moore.png";
 const projects = [
   {
     number: "01",
+    title: "DEWATECH",
+    category: "REAL ESTATE / BRAND EXPERIENCE",
+    description:
+      "A modern digital experience designed and built for Dewatech, a Real Estate and project managment, focused on strong visual presentation, interaction and a polished web experience.",
+    image: dewatech,
+    link: "https://dewatech.vercel.app/",
+  },
+
+  {
+    number: "02",
     title: "MARA MARI",
     category: "FOOD / BRAND EXPERIENCE",
     description:
@@ -16,7 +27,7 @@ const projects = [
     link: "https://mara-mari.vercel.app/",
   },
   {
-    number: "02",
+    number: "03",
     title: "THE OUTPOURING",
     category: "EVENT / DIGITAL EXPERIENCE",
     description:
@@ -25,7 +36,7 @@ const projects = [
     link: "https://the-outpouring-fqrf.vercel.app/",
   },
   {
-    number: "03",
+    number: "04",
     title: "TOF LUXURY",
     category: "E-COMMERCE / BRAND EXPERIENCE",
     description:
@@ -34,7 +45,7 @@ const projects = [
     link: "https://exodus08-web.github.io/TOF-Luxury-website/",
   },
   {
-    number: "04",
+    number: "05",
     title: "UNCLE MOORE MOTION",
     category: "AUTOMOTIVE / WEB EXPERIENCE",
     description:
